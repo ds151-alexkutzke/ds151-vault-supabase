@@ -33,7 +33,7 @@ export default function VaultScreen() {
 
     const { error } = await supabase.from('secret_notes').insert({
       content: newNote,
-      user_id: session?.user.id, // O ID vem com segurança do Contexto!
+      user_id: session?.user.id, // O ID vem com segurança do Contexto
     });
 
     if (error) {
